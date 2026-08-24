@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Module 8 - JavaScript Assignment</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Ostad • Module 8</span>
+            <h1>JavaScript DOM Assignment</h1>
+            <p>
+                15 JavaScript tasks demonstrating DOM manipulation,
+                events, conditions, counters, images and a To-Do List.
+            </p>
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- Task 1 -->
+        <section class="task-card">
+            <div class="task-number">Task 01</div>
+
+            <h2>Change Text</h2>
+
+            <h1 id="headingText">Hello World</h1>
+
+            <button onclick="changeHeading()">
+                Change Text
+            </button>
+        </section>
+
+
+        <!-- Task 2 -->
+        <section class="task-card">
+            <div class="task-number">Task 02</div>
+
+            <h2>Change Paragraph</h2>
+
+            <p id="paragraphText">
+                I am learning JavaScript.
+            </p>
+
+            <button onclick="changeParagraph()">
+                Change Paragraph
+            </button>
+        </section>
+
+
+        <!-- Task 3 -->
+        <section class="task-card">
+            <div class="task-number">Task 03</div>
+
+            <h2>Show & Hide</h2>
+
+            <p id="showHideText">
+                JavaScript is a powerful programming language for
+                creating interactive websites.
+            </p>
+
+            <div class="button-group">
+                <button onclick="showText()">
+                    Show
+                </button>
+
+                <button class="danger" onclick="hideText()">
+                    Hide
+                </button>
+            </div>
+        </section>
+
+
+        <!-- Task 4 -->
+        <section class="task-card">
+            <div class="task-number">Task 04</div>
+
+            <h2>Change Background Color</h2>
+
+            <div id="colorBox" class="color-box">
+                Background Color
+            </div>
+
+            <button onclick="changeBackground()">
+                Change Color
+            </button>
+        </section>
+
+
+        <!-- Task 5 -->
+        <section class="task-card">
+            <div class="task-number">Task 05</div>
+
+            <h2>Increase Number</h2>
+
+            <div id="increaseNumber" class="big-number">
+                0
+            </div>
+
+            <button onclick="increaseNumber()">
+                Increase
+            </button>
+        </section>
+
+
+        <!-- Task 6 -->
+        <section class="task-card">
+            <div class="task-number">Task 06</div>
+
+            <h2>Decrease Number</h2>
+
+            <div id="decreaseNumber" class="big-number">
+                10
+            </div>
+
+            <button onclick="decreaseNumber()">
+                Decrease
+            </button>
+        </section>
+
+
+        <!-- Task 7 -->
+        <section class="task-card">
+            <div class="task-number">Task 07</div>
+
+            <h2>Counter</h2>
+
+            <div id="counterValue" class="counter">
+                0
+            </div>
+
+            <div class="button-group">
+                <button onclick="increaseCounter()">
+                    Increase
+                </button>
+
+                <button class="danger" onclick="decreaseCounter()">
+                    Decrease
+                </button>
+
+                <button class="secondary" onclick="resetCounter()">
+                    Reset
+                </button>
+            </div>
+        </section>
+
+
+        <!-- Task 8 -->
+        <section class="task-card">
+            <div class="task-number">Task 08</div>
+
+            <h2>Input Value Show</h2>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name"
+            >
+
+            <button onclick="showName()">
+                Show Name
+            </button>
+
+            <div id="nameOutput" class="result">
+                Your name will appear here.
+            </div>
+        </section>
+
+
+        <!-- Task 9 -->
+        <section class="task-card">
+            <div class="task-number">Task 09</div>
+
+            <h2>Change Image</h2>
+
+            <img
+                id="changeImage"
+                class="demo-image"
+                src="https://picsum.photos/id/237/500/300"
+                alt="Demo Image"
+            >
+
+            <button onclick="changeImage()">
+                Change Image
+            </button>
+        </section>
+
+
+        <!-- Task 10 -->
+        <section class="task-card">
+            <div class="task-number">Task 10</div>
+
+            <h2>Change Text Color</h2>
+
+            <p id="colorText">
+                This paragraph will change its text color.
+            </p>
+
+            <button onclick="changeTextColor()">
+                Change Text Color
+            </button>
+        </section>
+
+
+        <!-- Task 11 -->
+        <section class="task-card">
+            <div class="task-number">Task 11</div>
+
+            <h2>Simple Login Check</h2>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+            >
+
+            <button onclick="loginCheck()">
+                Login
+            </button>
+
+            <div id="loginResult" class="result"></div>
+        </section>
+
+
+        <!-- Task 12 -->
+        <section class="task-card">
+            <div class="task-number">Task 12</div>
+
+            <h2>Age Check</h2>
+
+            <input
+                type="number"
+                id="ageInput"
+                placeholder="Enter your age"
+            >
+
+            <button onclick="checkAge()">
+                Check Age
+            </button>
+
+            <div id="ageResult" class="result"></div>
+        </section>
+
+
+        <!-- Task 13 -->
+        <section class="task-card">
+            <div class="task-number">Task 13</div>
+
+            <h2>Add Two Numbers</h2>
+
+            <input
+                type="number"
+                id="numberOne"
+                placeholder="First number"
+            >
+
+            <input
+                type="number"
+                id="numberTwo"
+                placeholder="Second number"
+            >
+
+            <button onclick="addNumbers()">
+                Add
+            </button>
+
+            <div id="sumResult" class="result"></div>
+        </section>
+
+
+        <!-- Task 14 -->
+        <section class="task-card">
+            <div class="task-number">Task 14</div>
+
+            <h2>Even or Odd</h2>
+
+            <input
+                type="number"
+                id="evenOddInput"
+                placeholder="Enter a number"
+            >
+
+            <button onclick="checkEvenOdd()">
+                Check
+            </button>
+
+            <div id="evenOddResult" class="result"></div>
+        </section>
+
+
+        <!-- Task 15 -->
+        <section class="task-card todo-card">
+            <div class="task-number">Task 15</div>
+
+            <h2>Simple To-Do List</h2>
+
+            <div class="todo-input">
+                <input
+                    type="text"
+                    id="todoInput"
+                    placeholder="Enter a task"
+                >
+
+                <button onclick="addTodo()">
+                    Add
+                </button>
+            </div>
+
+            <ul id="todoList"></ul>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>
+            Module 8 JavaScript Assignment
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
